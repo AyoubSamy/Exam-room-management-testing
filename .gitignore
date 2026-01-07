@@ -1,0 +1,20 @@
+# Backend build output
+backend/target/
+backend/.factorypath
+
+# Frontend build output and deps
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment configurations
+*.env
+backend/src/main/resources/application-*.properties
+frontend/.env.*
+
+# IDE and tooling
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
